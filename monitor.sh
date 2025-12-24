@@ -1,3 +1,3 @@
 #!/bin/bash
 echo "monitoring started"
-echo "monitoring servers"
+echo "monitoring servers in production"
